@@ -12,7 +12,7 @@ class Animal {
 
 // 2. Child class Dog that inherits from Animal
 class Cat extends Animal {
-    // Constructor for Dog
+    // Constructor for Cat
     constructor(name) {
         // Call the constructor of the parent class (Animal)
         super(name); // 'super' is used to access parent class constructor
@@ -27,7 +27,7 @@ class Cat extends Animal {
 let animal1 = new Animal("Animal");
 animal1.makeSound(); 
 
-// Instance of Dog
+// Instance of Cat
 let cat1 = new Cat("Oreo");
 cat1.makeSound(); 
 
